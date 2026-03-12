@@ -8,6 +8,7 @@ public class Principal {
 	static double Total;
 
 	public static void main(String[] args) {
+		Alemon.Alemon();
 		Menu();
 
 	}
