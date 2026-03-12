@@ -14,8 +14,8 @@ public class Principal {
 
 	private static void Menu() {
 		System.out.println("Escolha uma opçao abaixo");
-		System.out.println("1 - Preço Total");
-		System.out.println("2 - Troco");
+		System.out.println("1 - Preço Total:");
+		System.out.println("2 - Troco:");
 		int escolha = scan.nextInt();
 
 		switch (escolha) {
@@ -34,7 +34,7 @@ public class Principal {
 			return;
 
 		default:
-			System.out.println("Opcao inválida");
+			System.out.println("Opcao inválida.");
 			break;
 		}
 	}
